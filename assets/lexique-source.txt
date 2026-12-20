@@ -1,0 +1,15 @@
+ATTRIBUTION DE LA BASE LEXICALE MOTOUTIL
+
+Source : Lexique 4.15, base lexicale française de Boris New, Christophe Pallier, Gauvain Schalchli, Jessica Bourggin et Manuel Gimenes, avec les contributeurs mentionnés par le projet (notamment les contributions de Maxime Carrière et Valentin Gatien-Baron signalées pour la version 4.15).
+Site officiel : https://www.lexique.org/
+Archive officielle Lexique 4.15 : https://www.lexique.org/databases/Lexique/Lexique415.zip
+Documentation et versions : https://www.lexique.org/databases/Lexique/
+Licence source et adaptation : Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/
+
+Référence bibliographique indiquée par le projet : New, Boris, Christophe Pallier, Gauvain Schalchli, Jessica Bourggin et Manuel Gimenes. 2026. « Lexique 4: a major upgrade of the “Lexique” French Lexical Database ». Behavior Research Methods, Instruments, & Computers. La documentation mentionne également les travaux antérieurs sur Lexique et les fréquences issues de sous-titres.
+
+Adaptation Motoutil : les actifs lexique-words.json.gz et lexique-rhymes.json.gz sont construits à partir de Lexique4.15.txt. L’actif de mots conserve les graphies alphabétiques minuscules d’un seul mot et l’indicateur de lemme. L’index de rimes associe les transcriptions phonologiques IPA aux graphies ; les clés commencent à la dernière voyelle phonétique et incluent les phonèmes qui la suivent. Les rimes sont classées d’abord selon la fréquence observée de la forme écrite (champ 10_FreqMot) dans le corpus de sous-titres de Lexique ; ce classement de parcours ne juge pas la qualité d’une rime et n’est pas une probabilité de pertinence pour une phrase donnée.
+
+Les formes composées, locutions, abréviations, graphies capitalisées et catégories grammaticales non retenues sont écartées. Les graphies répétées sont fusionnées et les prononciations réunies. L’extrait adapté est redistribué sous CC BY-SA 4.0 avec attribution et indication des modifications. Il est partagé « en l’état » : il ne constitue pas un dictionnaire exhaustif et ne garantit pas qu’un mot soit accepté par un jeu, un concours ou un dictionnaire de référence.
+
+Le fichier public lexique-license.txt contient le texte de licence fourni avec l’archive Lexique 4.15. Le script de génération est scripts/build_lexicon.py.

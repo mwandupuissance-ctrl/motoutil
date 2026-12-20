@@ -1,0 +1,19 @@
+{
+  "name": "Motoutil — outils pour les mots",
+  "short_name": "Motoutil",
+  "description": "Onze outils gratuits pour les lettres, les mots, les textes et les nombres.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5146e5",
+  "icons": [
+    {
+      "src": "/motoutil-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
