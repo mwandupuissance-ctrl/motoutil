@@ -23,9 +23,9 @@ const ROUTES = [
 ];
 const OFFLINE_NOT_FOUND_PAGE = '/404.html';
 const ASSETS = [
-  '/assets/styles.css?v=24',
-  '/assets/app.js?v=24',
-  '/assets/site-routes.js?v=24',
+  '/assets/styles.css?v=25',
+  '/assets/app.js?v=25',
+  '/assets/site-routes.js?v=25',
   '/assets/lexique-loader.js',
   '/assets/lexique-words.json.gz',
   '/assets/lexique-rhymes.json.gz',
